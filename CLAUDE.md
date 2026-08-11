@@ -4,6 +4,13 @@
 
 Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
 
+gstack is vendored as a git submodule at `.claude/skills/gstack`. After cloning, run:
+
+```sh
+git submodule update --init
+.claude/skills/gstack/setup
+```
+
 Available gstack skills:
 
 - `/office-hours`
